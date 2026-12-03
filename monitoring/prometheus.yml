@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 10s
+scrape_configs:
+  - job_name: prometheus
+    static_configs: [{ targets: ["localhost:9090"] }]
+  - job_name: nginx            # прокси на входе
+    static_configs: [{ targets: ["nginx-exporter:9113"] }]
+  - job_name: node             # ОС
+    static_configs: [{ targets: ["node-exporter:9100"] }]

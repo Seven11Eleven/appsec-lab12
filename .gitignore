@@ -1,0 +1,4 @@
+secrets/
+certs/
+.vagrant/
+*.log
